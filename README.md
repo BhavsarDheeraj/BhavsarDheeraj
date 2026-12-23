@@ -44,7 +44,7 @@ A small LLM gateway that spends your free credits first. It pools Claude API acc
 
 A control plane for Claude Code logins. It keeps every machine on the account with the most usage left: automatic failover, usage analytics, governance policies, and Slack/Teams alerts. Self-hosted.
 
-`TypeScript` · `Node.js` · `PostgreSQL` · `Docker`
+`TypeScript` · `Node.js` · `SQLite`
 
 ## Selected work
 
