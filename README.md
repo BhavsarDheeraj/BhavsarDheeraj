@@ -56,4 +56,5 @@ Shipped to **Nokia, Vodafone Idea, PepsiCo, ZEE5 and AM/NS India**. All case stu
   <a href="https://x.com/dheeraj_bhavsar"><img src="https://img.shields.io/badge/x-000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://stackoverflow.com/users/7688783/dheeraj-bhavsar"><img src="https://img.shields.io/badge/stackoverflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
   <a href="mailto:dheerajbhavsar940@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://lounge.ai/@bhavsardheeraj"><img src="https://lounge.ai/api/badge/bhavsardheeraj" alt="Dheeraj Bhavsar on AI Lounge" height="28"></a>
 </p>
